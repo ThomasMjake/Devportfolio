@@ -20,33 +20,33 @@
     * COLORS
     */
 
-  /* light theme */
-  --background-light: hsl(293, 100%, 98%);
-  --on-background-light: hsl(264, 8%, 12%);
-  --surface-light: hsl(293, 100%, 98%);
-  --on-surface-light: hsl(264, 8%, 12%);
-  --on-surface-variant-light: hsl(264, 7%, 29%);
-  --surface-container-low-light: hsl(278, 44%, 96%);
-  --surface-container-light: hsl(276, 38%, 95%);
-  --surface-bright-light: hsl(293, 100%, 98%);
-  --primary-light: hsl(256, 34%, 48%);
+  /* light theme — Slate & Emerald */
+  --background-light: hsl(210, 20%, 98%);
+  --on-background-light: hsl(215, 28%, 14%);
+  --surface-light: hsl(210, 20%, 98%);
+  --on-surface-light: hsl(215, 28%, 14%);
+  --on-surface-variant-light: hsl(215, 16%, 35%);
+  --surface-container-low-light: hsl(210, 20%, 95%);
+  --surface-container-light: hsl(210, 18%, 92%);
+  --surface-bright-light: hsl(0, 0%, 100%);
+  --primary-light: hsl(168, 72%, 28%);
   --on-primary-light: hsl(0, 0%, 100%);
-  --outline-light: hsl(270, 4%, 47%);
-  --outline-variant-light: hsl(270, 11%, 79%);
+  --outline-light: hsl(215, 14%, 46%);
+  --outline-variant-light: hsl(214, 20%, 82%);
 
-  /* dark theme */
-  --background-dark: hsl(260, 14%, 8%);
-  --on-background-dark: hsl(280, 17%, 90%);
-  --surface-dark: hsl(260, 14%, 8%);
-  --on-surface-dark: hsl(280, 17%, 90%);
-  --on-surface-variant-dark: hsl(270, 11%, 79%);
-  --surface-container-low-dark: hsl(264, 8%, 12%);
-  --surface-container-dark: hsl(257, 10%, 14%);
-  --surface-bright-dark: hsl(270, 5%, 23%);
-  --primary-dark: hsl(258, 100%, 87%);
-  --on-primary-dark: hsl(259, 58%, 28%);
-  --outline-dark: hsl(264, 5%, 58%);
-  --outline-variant-dark: hsl(264, 7%, 29%);
+  /* dark theme — Deep Slate & Mint */
+  --background-dark: hsl(220, 22%, 9%);
+  --on-background-dark: hsl(210, 20%, 92%);
+  --surface-dark: hsl(220, 22%, 9%);
+  --on-surface-dark: hsl(210, 20%, 92%);
+  --on-surface-variant-dark: hsl(215, 16%, 72%);
+  --surface-container-low-dark: hsl(220, 18%, 13%);
+  --surface-container-dark: hsl(220, 18%, 16%);
+  --surface-bright-dark: hsl(220, 16%, 22%);
+  --primary-dark: hsl(166, 72%, 64%);
+  --on-primary-dark: hsl(170, 78%, 14%);
+  --outline-dark: hsl(215, 14%, 56%);
+  --outline-variant-dark: hsl(217, 16%, 28%);
 
   /** 
     * Typography 
@@ -871,3 +871,31 @@ body {
       }
   
   }
+
+/*-----------------------------------*\
+  #CUSTOM BRAND OVERRIDES
+\*-----------------------------------*/
+
+.brand-logo {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--on-surface);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-logo .brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  display: inline-block;
+}
+
+.section-subtitle,
+.card-subtitle {
+  font-family: 'JetBrains Mono', monospace;
+}
